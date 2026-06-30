@@ -1,0 +1,20 @@
+# environment.yml for `r_env`
+# Part 2: R data preparation — Seurat, arrow/parquet I/O, HDF5, tidyverse.
+# Direct dependencies only — conda resolves the transitive closure.
+# Pins are the versions this analysis was run with.
+# (r-arrow added: used by 8 scripts via library(arrow) but was missing from the dump.)
+name: r_env
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - r-base=4.2.3
+  - r-arrow
+  - r-seurat=5.1.0
+  - r-hdf5r=1.3.10
+  - r-matrix=1.6_5
+  - r-data.table=1.15.4
+  - r-dplyr=1.1.4
+  - r-tidyr=1.3.1
+  - r-readxl=1.4.3

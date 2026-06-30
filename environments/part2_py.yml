@@ -1,0 +1,19 @@
+# environment.yml for `part2_py`
+# Part 2: Python scripts — data_processing (preprocess/align/filter, ridge plots, QC)
+# and the analyses *.py (tree input prep, GUIDE drivers, correlations).
+# Direct dependencies only — conda resolves the transitive closure.
+# Shared pins mirror part1_rf's tested versions; matplotlib left unpinned (version not captured).
+name: part2_py
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.9.23
+  - pip=25.2
+  - numpy=2.0.2
+  - pandas=2.3.1
+  - scipy=1.13.1
+  - scikit-learn=1.6.1
+  - pyarrow=21.0.0
+  - matplotlib

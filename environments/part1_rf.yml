@@ -1,0 +1,18 @@
+# environment.yml for `part1_rf`
+# Part 1: Random Forest CV (Python / scikit-learn) + R for GUIDE pred.R and gen_data2.R.
+# Direct dependencies only — conda resolves the transitive closure.
+# Pins are the versions this analysis was run with.
+name: part1_rf
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.9.23
+  - pip=25.2
+  - numpy=2.0.2
+  - pandas=2.3.1
+  - scikit-learn=1.6.1
+  - r-base=4.3.3
+  - r-caret
+  - r-dplyr=1.1.4

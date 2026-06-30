@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: >-
+  Single-cell Tree-based Model for Genomic-Disease Association
+message: >-
+  If you use this software, please cite it using the metadata
+  from this file, and also cite GUIDE and the INCOV cohort.
+type: software
+authors:
+  - given-names: "Zhikang"
+    family-names: "Liu"
+    affiliation: ""
+abstract: >-
+  Interpretable GUIDE classification/regression trees relating
+  single-cell surface-protein (ADT) and RNA features to COVID-19
+  disease severity and status, including a cross-validated
+  scanCT2 logistic-tree benchmark that ingests a random-forest
+  probability as a predictor.
+keywords:
+  - single-cell
+  - CITE-seq
+  - COVID-19
+  - decision trees
+  - GUIDE
+  - random forest
+references:
+  - type: software
+    title: "GUIDE: Classification and Regression Trees"
+    authors:
+      - family-names: Loh
+        given-names: Wei-Yin
+    url: "https://pages.stat.wisc.edu/~loh/guide.html"
+    notes: External tool used to fit all trees; not redistributed in this repository.
+  - type: article
+    title: "ISB–Swedish COVID-19 (INCOV) cohort"
+    notes: >-
+      Replace with the exact citation for the cohort publication
+      whose single-cell data this analysis uses.
